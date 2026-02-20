@@ -1,0 +1,161 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Form and layout styles for registration/login/dashboard */
+.form-container {
+  max-width: 480px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(16,24,40,0.08);
+  background: #fff;
+  text-align: left;
+}
+.page-wrapper {
+  min-height: calc(100vh - 64px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+/* Background and theme */
+body, #root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg, #eef2ff 0%, #fef3c7 50%, #fff7ed 100%);
+  color: #0f172a;
+}
+
+.brand-accent {
+  display:inline-block;
+  background: linear-gradient(90deg,#8b5cf6,#06b6d4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Card accent */
+.form-container {
+  background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.95));
+  border: 1px solid rgba(99,102,241,0.08);
+  backdrop-filter: blur(6px);
+}
+
+.form-container:before {
+  content: '';
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, rgba(99,102,241,0.12), transparent 30%);
+  transform: translate(-40%, -60%);
+  pointer-events: none;
+}
+
+.form-row input {
+  transition: box-shadow .18s ease, border-color .18s ease;
+}
+
+.form-row label { color: #334155; }
+
+.btn { background: linear-gradient(90deg,#6366f1,#06b6d4); box-shadow: 0 6px 18px rgba(99,102,241,0.12); }
+.btn:hover { transform: translateY(-1px); }
+
+.page-header { margin-bottom: 1rem; }
+.site-title { font-size: 1.15rem; }
+
+.hero-sub { color:#475569; font-size: 0.95rem; margin-bottom:0.75rem }
+
+.nav { background: transparent; padding: 1rem 1.25rem; }
+
+.form-container h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1.4rem;
+}
+.form-row { margin-bottom: 0.75rem; }
+.form-row label { display: block; font-size: 0.9rem; margin-bottom: 0.25rem; color: #333; }
+.form-row input, .form-row textarea, .form-row select {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+.form-row input:focus, .form-row textarea:focus { outline: none; border-color: #6b8cff; box-shadow: 0 0 0 4px #e9edff; }
+.btn {
+  display: inline-block;
+  padding: 0.55rem 0.9rem;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.btn:disabled { opacity: 0.6; cursor: not-allowed; }
+.error { color: #b91c1c; margin-top: 0.5rem; }
+.topbar { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+.logout-btn { background:#ef4444; }
+
+/* Task list */
+.task-list { list-style: none; padding: 0; margin: 1rem 0 0 0; }
+.task-list li { padding: 0.6rem; border-bottom: 1px solid #f0f0f0; display:flex; align-items:center; justify-content:space-between; }
+.task-left { display:flex; align-items:center; gap:8px; }
+.task-actions button { margin-left:8px; }
+
+/* Navigation */
+.nav { display:flex; justify-content:space-between; align-items:center; padding:0.5rem 1rem; background:#ffffff; border-bottom:1px solid #eee; }
+.nav a { color:#111827; text-decoration:none; font-weight:600; margin-right:12px; }
+.nav-left a { font-size:1rem; }
+.nav-right { display:flex; align-items:center; gap:8px; }
+.nav-user { color:#374151; margin-left:8px; font-weight:600; }
+
+/* Inline header used on pages like Register */
+.page-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem; }
+.site-title { font-weight:700; font-size:1.1rem; color:#111827; }
+.inline-actions { display:flex; gap:8px; align-items:center; }
+.inline-actions a { color:#4f46e5; text-decoration:none; font-weight:600; }
+.inline-actions a:hover { text-decoration:underline; }
+
+
